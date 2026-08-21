@@ -1,64 +1,45 @@
-<h1 align="center">Alex Krents</h1>
-
 <p align="center">
-  <strong>AI Agents · Business Automation · Agentic Systems</strong>
+  <img src="./assets/profile-card-ascii.svg" alt="Alex Krents profile card with ASCII self portrait" width="100%" />
 </p>
 
 <p align="center">
-  Building AI-powered systems that automate real business operations.
+  <a href="https://t.me/alexkrents"><img src="https://img.shields.io/badge/Telegram-@alexkrents-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <img src="https://komarev.com/ghpvc/?username=alexandrkrents&style=flat-square&color=2f81f7" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/alexandrkrents?style=flat-square&logo=github&label=Followers" alt="GitHub followers" />
+</p>
+
+## About me
+
+I build **AI agents, automation and optimization systems** for real business workflows.
+
+Currently:
+- Head of **Yellow Club**
+- Building **Yellow Club Agent**
+- Working on **Minecraft server infrastructure projects**
+- Building a **cleaning services aggregator for the Czech Republic**
+
+## Stack
+
+- **Languages:** Python, JavaScript, HTML, CSS
+- **Tools & Tech:** Telegram Bot API, SQLite, Ollama, Notion API, REST APIs, Web Apps
+
+## Highlight
+
+This profile header includes an **ASCII portrait generated from my own photo**, inspired by terminal / neofetch-style GitHub profile cards.
+
+## Contact
+
+- **Telegram:** [@alexkrents](https://t.me/alexkrents)
+
+## GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=alexandrkrents&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexandrkrents&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
 </p>
 
 ---
 
-## About
-
-Founder focused on building **AI agents, business automation and agentic operating systems**.
-
-I design systems that connect AI with real workflows — clients, employees, payments, communications, internal tools and operational processes.
-
-My focus is not AI demos, but systems that can actually operate inside a business.
-
----
-
-## What I build
-
-**AI Agents**  
-Agents that understand tasks, work with business data, use tools and execute workflows.
-
-**Business Automation**  
-Automation of repetitive operational processes across clients, staff, payments and communications.
-
-**Agentic Systems**  
-Platforms where AI agents, APIs, business data and workflows work together as one operational system.
-
----
-
-## Currently building
-
-### Yellow Club Agent
-
-AI-powered operating system for an education business.
-
-It connects:
-
-- Client operations
-- Staff workflows
-- Payments
-- Communications
-- Internal automation
-- Management tools
-- Business data and integrations
-
-> Turning fragmented business processes into one connected AI-powered system.
-
----
-
-## Current focus
-
-`AI Agents` · `Automation` · `Agentic Systems` · `Workflow Orchestration` · `APIs` · `Telegram` · `Web Apps`
-
----
-
 <p align="center">
-  <strong>Building practical AI systems for real businesses.</strong>
+  <strong>AI Agents · Automation · Optimization · Infrastructure</strong>
 </p>

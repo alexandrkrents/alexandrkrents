@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Alex Krents GitHub profile card with ASCII portrait</title>
+  <desc id="desc">Terminal-inspired GitHub profile card for Alex Krents with an ASCII art portrait generated from a personal photo.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="698" rx="18" fill="url(#bg)" stroke="#30363d" stroke-width="2"/>
+
+  <circle cx="32" cy="30" r="7" fill="#ff5f56"/>
+  <circle cx="56" cy="30" r="7" fill="#ffbd2e"/>
+  <circle cx="80" cy="30" r="7" fill="#27c93f"/>
+  <text x="110" y="36" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">README.md — alexandrkrents</text>
+
+  <rect x="30" y="60" width="1140" height="610" rx="12" fill="#0b1220" stroke="#21262d" stroke-width="1"/>
+  <line x1="500" y1="88" x2="500" y2="642" stroke="#21262d" stroke-width="1"/>
+
+  <text x="58" y="92" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">ASCII_SELF</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c9d1d9" xml:space="preserve">
+    <text x="58" y="118">
+      <tspan x="58" dy="0">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@@@@@@@%@@@@@@@@@@@@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@@@@@%%%%%@@@%@@@@@@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@@@@%###*#%##*#%@@@@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@@@%**++++++++**%@@@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@@%#*+++++++++**%@@@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@%%#*+++++++++**%@@@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@@%#**++++++++**#@@@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@@%##*+++++++***#@@@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@%%@%%%#*****##%%##@@@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@%%@@@@@%##%%@@%%%#%%@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@@@@@@@#*%@@@@%%###@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@@@@@@@#+#%%%%%**##@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@%%%%%%@#***###*+*##@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@%####%%#*****++**#*@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@%##*#%%#***++****##@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@%##*#%#+**+++**###@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@%%#*%@@%%#*+***##%@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@@%##%@@@%#*****#%@@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@@%##%@%%##****##@@@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@@%%%%%######**#%@@@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@@@%%@@@%%%#####%@@@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@@@%%@%%#######%@@@@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@@@%%%%%%%####%%@@@@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@@@@@%%%%####%%%@@@@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@@@@@%##**##%%@%@@@@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@@@@@%%####%@@%%@@@@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@@@@@@%%%%%@@%#%@@@@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@@@@@@@@@@@@@%#%@@@@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@@@@@@@@@@@%%##@@@@@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@@@@@@@@@@%%##%@@@@@@@@@@@</tspan><tspan x="58" dy="16">@@@@@@@@@@@@@@@@@%%%##@@@@@@@@@@@@</tspan>
+    </text>
+  </g>
+
+  <text x="58" y="600" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">Generated from your portrait photo</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">
+    <text x="535" y="108" fill="#58a6ff">alexandrkrents</text>
+    <text x="535" y="132" fill="#8b949e">──────────────────────────────────────────────────────</text>
+
+    <text x="535" y="178" fill="#f0883e">Name</text>
+    <text x="735" y="178" fill="#c9d1d9">Alex Krents</text>
+
+    <text x="535" y="214" fill="#f0883e">Role</text>
+    <text x="735" y="214" fill="#c9d1d9">Head of Yellow Club</text>
+
+    <text x="535" y="250" fill="#f0883e">Focus</text>
+    <text x="735" y="250" fill="#c9d1d9">AI Agents · Automation · Optimization</text>
+
+    <text x="535" y="286" fill="#f0883e">Languages</text>
+    <text x="735" y="286" fill="#c9d1d9">Python · JavaScript · HTML · CSS</text>
+
+    <text x="535" y="322" fill="#f0883e">Stack</text>
+    <text x="735" y="322" fill="#c9d1d9">Telegram · SQLite · Ollama · Notion API</text>
+
+    <text x="535" y="358" fill="#f0883e">Leader</text>
+    <text x="735" y="358" fill="#c9d1d9">Yellow Club</text>
+
+    <text x="535" y="394" fill="#f0883e">Projects</text>
+    <text x="735" y="394" fill="#c9d1d9">Yellow Club Agent</text>
+    <text x="735" y="418" fill="#c9d1d9">Minecraft server infrastructure</text>
+    <text x="735" y="442" fill="#c9d1d9">Cleaning aggregator · Czech Republic</text>
+
+    <text x="535" y="490" fill="#f0883e">Telegram</text>
+    <text x="735" y="490" fill="#c9d1d9">@alexkrents</text>
+
+    <text x="535" y="526" fill="#f0883e">GitHub</text>
+    <text x="735" y="526" fill="#c9d1d9">github.com/alexandrkrents</text>
+
+    <text x="535" y="562" fill="#f0883e">Status</text>
+    <text x="735" y="562" fill="#3fb950">● building</text>
+
+    <text x="535" y="610" fill="#8b949e" font-size="15">AI systems for real business operations.</text>
+  </g>
+</svg>
