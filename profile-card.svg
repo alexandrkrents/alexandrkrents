@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560" role="img" aria-labelledby="title desc">
+  <title id="title">Alex Krents GitHub profile terminal card</title>
+  <desc id="desc">Terminal-inspired profile card for Alex Krents, Head of Yellow Club, building AI agents and business automation.</desc>
+
+  <rect x="1" y="1" width="1098" height="558" rx="18" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+
+  <circle cx="32" cy="30" r="7" fill="#ff5f56"/>
+  <circle cx="56" cy="30" r="7" fill="#ffbd2e"/>
+  <circle cx="80" cy="30" r="7" fill="#27c93f"/>
+  <text x="108" y="36" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">README.md — alexandrkrents</text>
+
+  <line x1="430" y1="66" x2="430" y2="515" stroke="#21262d" stroke-width="1"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#8b949e" xml:space="preserve">
+    <text x="65" y="115">
+      <tspan x="65" dy="0">           █████╗ ██╗  ██╗</tspan>
+      <tspan x="65" dy="25">          ██╔══██╗██║ ██╔╝</tspan>
+      <tspan x="65" dy="25">          ███████║█████╔╝ </tspan>
+      <tspan x="65" dy="25">          ██╔══██║██╔═██╗ </tspan>
+      <tspan x="65" dy="25">          ██║  ██║██║  ██╗</tspan>
+      <tspan x="65" dy="25">          ╚═╝  ╚═╝╚═╝  ╚═╝</tspan>
+    </text>
+  </g>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="70" y="325" fill="#58a6ff" font-size="19">alexandrkrents@github</text>
+    <text x="70" y="350" fill="#8b949e" font-size="16">────────────────────────────</text>
+    <text x="70" y="385" fill="#c9d1d9" font-size="15">AI agents · business automation</text>
+    <text x="70" y="411" fill="#c9d1d9" font-size="15">optimization · operational systems</text>
+    <text x="70" y="437" fill="#c9d1d9" font-size="15">Minecraft infrastructure projects</text>
+    <text x="70" y="463" fill="#c9d1d9" font-size="15">product development</text>
+  </g>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">
+    <text x="470" y="100" fill="#58a6ff">alexandrkrents</text>
+    <text x="470" y="126" fill="#8b949e">──────────────────────────────────────────────</text>
+
+    <text x="470" y="164" fill="#f0883e">Name</text>
+    <text x="625" y="164" fill="#c9d1d9">Alex Krents</text>
+
+    <text x="470" y="198" fill="#f0883e">Role</text>
+    <text x="625" y="198" fill="#c9d1d9">Head of Yellow Club</text>
+
+    <text x="470" y="232" fill="#f0883e">Focus</text>
+    <text x="625" y="232" fill="#c9d1d9">AI Agents · Automation · Optimization</text>
+
+    <text x="470" y="266" fill="#f0883e">Languages</text>
+    <text x="625" y="266" fill="#c9d1d9">Python · JavaScript · HTML · CSS</text>
+
+    <text x="470" y="300" fill="#f0883e">Stack</text>
+    <text x="625" y="300" fill="#c9d1d9">Telegram · SQLite · Ollama · Notion API</text>
+
+    <text x="470" y="334" fill="#f0883e">Project</text>
+    <text x="625" y="334" fill="#c9d1d9">Yellow Club Agent</text>
+
+    <text x="470" y="368" fill="#f0883e">Projects</text>
+    <text x="625" y="368" fill="#c9d1d9">Minecraft server infrastructure</text>
+
+    <text x="470" y="402" fill="#f0883e">Startup</text>
+    <text x="625" y="402" fill="#c9d1d9">Cleaning aggregator · Czech Republic</text>
+
+    <text x="470" y="436" fill="#f0883e">Telegram</text>
+    <text x="625" y="436" fill="#c9d1d9">@alexkrents</text>
+
+    <text x="470" y="470" fill="#f0883e">GitHub</text>
+    <text x="625" y="470" fill="#c9d1d9">github.com/alexandrkrents</text>
+
+    <text x="470" y="504" fill="#f0883e">Status</text>
+    <text x="625" y="504" fill="#3fb950">● building</text>
+  </g>
+</svg>
