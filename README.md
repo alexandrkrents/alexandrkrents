@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile-card-ascii.svg" alt="Alex Krents profile card with ASCII self portrait" width="100%" />
+  <img src="./profile-card-ascii.svg" alt="Alex Krents profile card with ASCII portrait" width="100%" />
 </p>
 
 <p align="center">
@@ -26,10 +26,3 @@ Currently:
 ## Contact
 
 - **Telegram:** [@alexkrents](https://t.me/alexkrents)
-
-## GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=alexandrkrents&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexandrkrents&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
-</p>
