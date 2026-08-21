@@ -23,10 +23,6 @@ Currently:
 - **Languages:** Python, JavaScript, HTML, CSS
 - **Tools & Tech:** Telegram Bot API, SQLite, Ollama, Notion API, REST APIs, Web Apps
 
-## Highlight
-
-This profile header includes an **ASCII portrait generated from my own photo**, inspired by terminal / neofetch-style GitHub profile cards.
-
 ## Contact
 
 - **Telegram:** [@alexkrents](https://t.me/alexkrents)
@@ -36,46 +32,4 @@ This profile header includes an **ASCII portrait generated from my own photo**, 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=alexandrkrents&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexandrkrents&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
-</p>
-
----
-
-<p align="center">
-  <strong>AI Agents · Automation · Optimization · Infrastructure</strong>
-</p>
-
-## About me
-
-I build **AI agents, automation and optimization systems** for real business workflows.
-
-Currently:
-- Head of **Yellow Club**
-- Building **Yellow Club Agent**
-- Working on **Minecraft server infrastructure projects**
-- Building a **cleaning services aggregator for the Czech Republic**
-
-## Stack
-
-- **Languages:** Python, JavaScript, HTML, CSS
-- **Tools & Tech:** Telegram Bot API, SQLite, Ollama, Notion API, REST APIs, Web Apps
-
-## Highlight
-
-This profile header includes an **ASCII portrait generated from my own photo**, inspired by terminal / neofetch-style GitHub profile cards.
-
-## Contact
-
-- **Telegram:** [@alexkrents](https://t.me/alexkrents)
-
-## GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=alexandrkrents&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexandrkrents&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
-</p>
-
----
-
-<p align="center">
-  <strong>AI Agents · Automation · Optimization · Infrastructure</strong>
 </p>
